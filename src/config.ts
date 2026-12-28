@@ -19,7 +19,7 @@ export interface Config {
 export function getConfig(env: Env): Config {
   const webBase = (env.UPSTREAM_WEB_BASE ?? "https://movieboxhd.net").replace(/\/+$/, "");
   return {
-    apiBase: (env.UPSTREAM_API_BASE ?? "https://h5-api.aoneroom.com").replace(/\/+$/, ""),
+    apiBase: (env.UPSTREAM_API_BASE ?? "https://api6.aoneroom.com").replace(/\/+$/, ""),
     webBase,
     webHost: env.UPSTREAM_WEB_HOST ?? new URL(webBase).host,
     timezone: env.TIMEZONE ?? "Asia/Dhaka",
