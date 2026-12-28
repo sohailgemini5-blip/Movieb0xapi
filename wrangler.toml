@@ -1,0 +1,10 @@
+name = "chitrobox"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+[vars]
+UPSTREAM_API_BASE = "https://h5-api.aoneroom.com"
+UPSTREAM_WEB_BASE = "https://movieboxhd.net"
+UPSTREAM_WEB_HOST = "movieboxhd.net"
+TIMEZONE = "Asia/Dhaka"
+LANGUAGE = "en"
